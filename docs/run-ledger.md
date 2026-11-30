@@ -8,6 +8,7 @@ Monitored bundle: `569fdab6c17d…`.
 
 | wall time | cadence | sim date | status | verdict | O/E [95% CI] | observed / expected | n matured | AUC (report only) | immature expected | link |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-11-30 08:23 UTC | weekly | 2023-12-04 | succeeded | ok | 1.158 [0.856, 1.530] | 49.0 / 42.3 | 2220.0 | 0.836 | 12.7 | [run](https://github.com/fma00/synthea-readmission-risk/actions/runs/46380464855) |
 | 2026-11-25 19:57 UTC | - | - | failed (clock) | - | - | - | - | - | - | [run](https://github.com/fma00/synthea-readmission-risk/actions/runs/45690020238) |
 | 2026-11-23 07:39 UTC | weekly | 2023-11-27 | succeeded | ok | 1.074 [0.786, 1.433] | 46.0 / 42.8 | 2207.0 | 0.833 | 13.5 | [run](https://github.com/fma00/synthea-readmission-risk/actions/runs/45132140477) |
 | 2026-11-16 06:30 UTC | weekly | 2023-11-20 | succeeded | ok | 0.973 [0.701, 1.315] | 42.0 / 43.2 | 2190.0 | 0.837 | 11.2 | [run](https://github.com/fma00/synthea-readmission-risk/actions/runs/43816633114) |
